@@ -1,6 +1,6 @@
-# areySumeetJi UI Libraries 🎨
+# 🎨 areySumeetJi UI Libraries
 
-A modern, open-source React UI component library built with love. Grab what you need, contribute what you can, and don't forget to ⭐ star the repo!
+A beautiful, open-source React UI component library built with love. Grab components, customize them, and give us a ⭐!
 
 ## 📦 Installation
 
@@ -10,59 +10,43 @@ npm install areysumeetji-ui
 yarn add areysumeetji-ui
 ```
 
-## 🧩 Components
+## 🚀 Features
 
-| Component | Description |
-|-----------|-------------|
-| **Background** | Beautiful background components and patterns |
-| **Footer** | Ready-to-use footer layouts |
-| **Navbar** | Responsive navigation bar components |
-| **Button** | Customizable button variants |
-| **TextAnimation** | Eye-catching text animation effects |
-| **Divs** | Styled container and layout components |
-| **General** | Utility components and helpers |
+- 🎯 **Modular Components** - Use only what you need
+- 🎨 **Customizable** - Easy to style and extend
+- ⚡ **Lightweight** - Minimal bundle size
+- 📱 **Responsive** - Works on all devices
+- 🌙 **Dark Mode Support** - Built-in theme support
 
-## 📁 Project Structure
+## 📁 Component Categories
 
-```
-components/
-├── background/       # Background components
-├── footer/          # Footer components
-├── navbar/          # Navigation components
-├── button/          # Button components
-├── text-animation/  # Text animation components
-├── divs/            # Container & layout components
-└── general/         # Utility & miscellaneous components
-```
-
-## 🚀 Usage
-
-```jsx
-import { Button, Navbar, Footer } from 'areysumeetji-ui';
-
-function App() {
-  return (
-    <>
-      <Navbar />
-      <Button variant="primary">Click Me!</Button>
-      <Footer />
-    </>
-  );
-}
-```
+| Category | Description |
+|----------|-------------|
+| [Background](/components/background) | Animated and gradient backgrounds |
+| [Navbar](/components/navbar) | Navigation bar components |
+| [Footer](/components/footer) | Footer layouts and designs |
+| [Button](/components/button) | Interactive button components |
+| [Text Animation](/components/text-animation) | Animated text effects |
+| [Divs](/components/divs) | Container and layout dividers |
+| [General](/components/general) | Utility and miscellaneous components |
 
 ## 🤝 Contributing
 
 Contributions are welcome! Feel free to:
-- Open issues for bugs or feature requests
-- Submit pull requests
-- Improve documentation
-- Share the project
+1. Fork the repository
+2. Create your feature branch (`git checkout -b feature/amazing-feature`)
+3. Commit your changes (`git commit -m 'Add amazing feature'`)
+4. Push to the branch (`git push origin feature/amazing-feature`)
+5. Open a Pull Request
+
+## ⭐ Support
+
+If you find this library helpful, please consider giving it a star! It helps others discover this project.
 
 ## 📄 License
 
-MIT © [Sumeet](https://github.com/Sumeet138)
+MIT License - feel free to use in your projects!
 
 ---
 
-Made with ❤️ by areySumeetJi
+Made with ❤️ by [Sumeet138](https://github.com/Sumeet138)
